@@ -1,0 +1,52 @@
+
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: ID: Name: Quantity: Threshold: Target stock: 
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: ID: Units: LOW STOCK ALERT: PO-1 | A | units=16 | PENDING
+
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: PO-1 | A | units=16 | PENDING
+
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: Order number: 
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: A | Bolts | stock=20 | threshold=5
+
+1. Add product
+2. Issue stock
+3. Receive stock
+4. View inventory
+5. View orders
+6. Receive purchase order
+7. Exit
+Choice: 

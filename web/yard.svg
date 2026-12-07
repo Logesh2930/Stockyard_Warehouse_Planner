@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="242" viewBox="0 0 590 242" fill="none">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 .5H.5V26" stroke="#a0b9a5" stroke-opacity=".16"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".29" stop-color="white" stop-opacity=".9"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-fade"><path fill="url(#fade)" d="M0 0h590v242H0z"/></mask>
+    <linearGradient id="deck" x1="237" y1="99" x2="469" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344e48"/><stop offset="1" stop-color="#253a36"/>
+    </linearGradient>
+    <g id="mint-crate" stroke-linejoin="round">
+      <path d="M0 17 32 0l33 17-33 17z" fill="#698d68" stroke="#a2c494"/>
+      <path d="M0 17v31l32 17V34z" fill="#36554b" stroke="#87ac81"/>
+      <path d="M32 34v31l33-17V17z" fill="#4e7559" stroke="#a2c494"/>
+      <path d="m8 32 14 7m-14-1 10 5" stroke="#9dba91" stroke-linecap="round"/>
+      <path d="m14 10 33 17v8l7-3v-8L21 6z" fill="#bad3a0" opacity=".82"/>
+    </g>
+    <g id="lime-crate" stroke-linejoin="round">
+      <path d="M0 19 37 0l37 19-37 20z" fill="#d9fb76" stroke="#e5ff9f"/>
+      <path d="M0 19v36l37 20V39z" fill="#809f50" stroke="#c6e777"/>
+      <path d="M37 39v36l37-20V19z" fill="#b0d45e" stroke="#e5ff9f"/>
+      <path d="m8 36 17 9m-17-2 12 7m26 2 18-10m-18 16 12-7" stroke="#293e32" stroke-opacity=".72" stroke-linecap="round"/>
+      <path d="m13 12 38 20v10l9-5V27L22 7z" fill="#efffc3"/>
+    </g>
+  </defs>
+  <path fill="url(#grid)" mask="url(#grid-fade)" d="M0 0h590v242H0z"/>
+  <path d="m97 177 281-143m-236 190L533 28m-279 210L570 79m-211 162 210-105" stroke="#90ba91" stroke-opacity=".12"/>
+  <path d="M199 110h-32l-22-22h-32m320 1 22-22h47m-53 115h30l22-22h26" stroke="#a0c092" stroke-opacity=".58"/>
+  <circle cx="113" cy="88" r="2" fill="#c6ea87"/><circle cx="502" cy="67" r="2" fill="#c6ea87"/><circle cx="527" cy="160" r="2" fill="#c6ea87"/>
+  <path d="m161 154 178-89 153 78-178 91z" fill="#151e25" fill-opacity=".72" stroke="#7b9b81" stroke-opacity=".48" stroke-dasharray="4 5"/>
+  <path d="M181 149v14l134 68v-14m0 0v14l154-79v-14" fill="#263a36" stroke="#789381"/>
+  <path d="m181 149 157-79 131 68-154 79z" fill="url(#deck)" stroke="#a6bb94"/>
+  <path d="m208 135 134 68m-107-82 133 68m-107-82 133 68m-107-82 133 68m-107-81 133 68M208 162l156-79m-130 93 156-79m-130 93 156-80m-130 94 156-80" stroke="#769883" stroke-opacity=".33"/>
+  <path d="m181 156 134 68 154-79" stroke="#8fa98d" stroke-opacity=".47"/>
+  <use href="#mint-crate" x="310" y="50"/>
+  <use href="#mint-crate" x="258" y="78"/>
+  <use href="#mint-crate" x="369" y="76"/>
+  <use href="#lime-crate" x="307" y="99"/>
+  <use href="#mint-crate" x="254" y="38"/>
+  <use href="#lime-crate" x="307" y="53"/>
+  <path d="m199 56 8 0m-4-4v8m235 134h8m-4-4v8m65-110h8m-4-4v8m-286 88h8m-4-4v8" stroke="#8eaa84" stroke-opacity=".63"/>
+  <g fill="#a3b7a9" font-family="monospace" font-size="8" letter-spacing="1.4">
+    <text x="112" y="77">ZONE A</text>
+    <text x="455" y="56">STOCK MAP</text>
+    <text x="493" y="151">01 / YARD</text>
+  </g>
+</svg>
